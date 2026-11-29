@@ -1,135 +1,98 @@
 <!doctype html>
 <html lang="en">
-  <!-- ========================================
-     STRUCTURED DATA - PLOTBASE
-========================================= -->
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-{
-  "@type": "Organization",
-  "@id": "https://plotbase.co.tz/#organization",
-  "name": "Plotbase",
-  "url": "https://plotbase.co.tz/",
-  "logo": "https://plotbase.co.tz/plotbase-logo.png",
-  "description": "Digital tools and management solutions for smarter real estate operations in Tanzania."
-},
-    {
-      "@type": "WebSite",
-      "@id": "https://plotbase.co.tz/#website",
-      "url": "https://plotbase.co.tz/",
-      "name": "Plotbase",
-      "alternateName": "Plotbase Tanzania",
-      "publisher": {
-        "@id": "https://plotbase.co.tz/#organization"
-      },
-      "inLanguage": "en"
-    }
-  ]
-}
-</script>
   <head>
-    <!-- Character Encoding -->
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- Responsive Design -->
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
-
-    <!-- Favicon -->
-    <link
-      rel="icon"
-      type="image/x-icon"
-      href="/favicon.ico"
-    />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="canonical" href="https://plotbase.co.tz/" />
 
     <!-- ========================================
          DEFAULT SEO METADATA
     ========================================= -->
-
     <title>Plotbase Tanzania | Digital Tools for Smarter Real Estate</title>
-
     <meta
       name="description"
       content="Explore Ramani, FikaSite and ardhiMaarifa. Digital tools for land mapping, site visit management, real estate knowledge and business operations in Tanzania."
     />
-
     <meta name="author" content="Plotbase" />
 
     <!-- ========================================
          OPEN GRAPH METADATA
     ========================================= -->
-
     <meta property="og:type" content="website" />
-
     <meta property="og:site_name" content="Plotbase" />
-
     <meta property="og:locale" content="en_TZ" />
-
     <meta
       property="og:title"
       content="Plotbase Tanzania | Digital Tools for Smarter Real Estate"
     />
-
     <meta
       property="og:description"
       content="Explore Ramani, FikaSite and ardhiMaarifa. Digital tools for land mapping, site visit management, real estate knowledge and business operations in Tanzania."
     />
-
-    <meta
-  property="og:image"
-  content="https://plotbase.co.tz/og-image.png"
-/>
-
-<meta property="og:image:type" content="image/png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="plotbase" />
+    <meta property="og:image" content="https://plotbase.co.tz/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Plotbase Tanzania" />
 
     <!-- ========================================
          TWITTER / X METADATA
     ========================================= -->
-
-<meta name="twitter:card" content="summary_large_image" />
-
-<meta
-  name="twitter:image"
-  content="https://plotbase.co.tz/og-image.png"
-/>
-
-<meta name="twitter:image:alt" content="plotbase" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://plotbase.co.tz/og-image.png" />
+    <meta name="twitter:image:alt" content="Plotbase Tanzania" />
 
     <!-- ========================================
          FONTS
     ========================================= -->
-
-    <link
-      rel="preconnect"
-      href="https://fonts.googleapis.com"
-    />
-
-    <link
-      rel="preconnect"
-      href="https://fonts.gstatic.com"
-      crossorigin
-    />
-
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;600;700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- ========================================
+         STRUCTURED DATA - PLOTBASE
+    ========================================= -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://plotbase.co.tz/#organization",
+            "name": "Plotbase",
+            "alternateName": "Plotbase Tanzania",
+            "url": "https://plotbase.co.tz/",
+            "logo": "https://plotbase.co.tz/plotbase-logo.png",
+            "description": "Digital tools and management solutions for smarter real estate operations in Tanzania.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Dar es Salaam",
+              "addressCountry": "TZ"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://plotbase.co.tz/#website",
+            "url": "https://plotbase.co.tz/",
+            "name": "Plotbase",
+            "alternateName": "Plotbase Tanzania",
+            "publisher": {
+              "@id": "https://plotbase.co.tz/#organization"
+            },
+            "inLanguage": "en"
+          }
+        ]
+      }
+    </script>
   </head>
 
   <body>
     <div id="root"></div>
-
-    <script
-      type="module"
-      src="/src/main.jsx"
-    ></script>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
